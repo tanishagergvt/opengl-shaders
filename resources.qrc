@@ -1,0 +1,27 @@
+<RCC>
+    <qresource prefix="/">
+        <file>models/snowman.obj</file>
+        <file>shaders/blinn_phong.frag.glsl</file>
+        <file>shaders/blinn_phong.vert.glsl</file>
+        <file>shaders/blur.frag.glsl</file>
+        <file>shaders/conway.frag.glsl</file>
+        <file>shaders/lambert.frag.glsl</file>
+        <file>shaders/lambert.vert.glsl</file>
+        <file>shaders/matcap.frag.glsl</file>
+        <file>shaders/matcap.vert.glsl</file>
+        <file>shaders/melt.frag.glsl</file>
+        <file>shaders/melt.vert.glsl</file>
+        <file>shaders/no_op.frag.glsl</file>
+        <file>shaders/passthrough.vert.glsl</file>
+        <file>shaders/retro.frag.glsl</file>
+        <file>shaders/sobel.frag.glsl</file>
+        <file>textures/background.png</file>
+        <file>textures/gold.png</file>
+        <file>textures/haunted.png</file>
+        <file>textures/normals.jpg</file>
+        <file>textures/plastic.png</file>
+        <file>textures/red_wax.png</file>
+        <file>textures/silver.jpg</file>
+        <file>textures/snowman.png</file>
+    </qresource>
+</RCC>
